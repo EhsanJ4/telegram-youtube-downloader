@@ -1,0 +1,9 @@
+# Runtime tested on CPython 3.10+.
+python-telegram-bot[all]>=22.7,<23
+yt-dlp[default]>=2026.8.19
+bgutil-ytdlp-pot-provider>=2.0.2
+curl_cffi>=0.16.0
+python-dotenv>=1.0.1,<2
+mutagen>=1.47.0,<2
+tzdata>=2024.1
+psutil>=5.9.0,<8
